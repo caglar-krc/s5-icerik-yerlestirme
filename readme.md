@@ -1,3 +1,9 @@
+# PROJE HAKKINDA
+
+JavaScript kullanarak bir web sayfasının içeriklerini dinamik olarak yerleştirdim. Harici bir içerik dosyasından alınan verilerle görselleri, navigasyon bağlantılarını, başlıkları, metinleri ve iletişim bilgilerini DOM üzerinden güncelledim.
+
+
+
 # İçerik Yerleştirme
 
 Çalıştığın firma, uluslararası bir Dijital Pazarlama ajansının web sayfasını kodluyor. Hazırlanacak sayfa birçok farklı dilde hizmet verecek. Bu yüzden statik bir HTML kullanmak yerine, içeriğin DOM metodları ve JavaScript kullanılarak sayfaya yerleştirilmesi gerekiyor.
